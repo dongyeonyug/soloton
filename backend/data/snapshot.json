@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "snapshot_as_of": "2026-12-18T12:18:31.904069",
+  "snapshot_as_of": "2026-12-18T21:44:59.283387",
   "source": "live-collect (hybrid)",
   "spots": {
     "haeundae": {
@@ -15,7 +15,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -30,7 +30,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -45,7 +45,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -60,7 +60,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 13.3
@@ -75,7 +75,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -91,253 +91,253 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 1046,
-      "forecast_fetch_duration_ms": 555,
+      "observation_fetch_duration_ms": 947,
+      "forecast_fetch_duration_ms": 653,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.44,
-          "wind_speed": 4.14
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.4,
-          "wind_speed": 3.89
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 2.82
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.3,
-          "wind_speed": 3.69
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.93
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.21
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.45
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 2.75
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 3.61
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.8
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 4.0
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 4.39
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 4.09
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.55
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.06
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 4.03
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 3.97
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.14,
-          "wind_speed": 4.31
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.14,
-          "wind_speed": 4.6
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 4.96
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 4.47
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.22,
-          "wind_speed": 4.39
+          "wind_speed": 5.19
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.24,
-          "wind_speed": 4.35
+          "wind_speed": 4.21
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.24,
-          "wind_speed": 4.02
+          "wind_speed": 4.05
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.26,
-          "wind_speed": 4.07
+          "wind_speed": 4.16
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.24,
-          "wind_speed": 4.16
+          "wind_speed": 3.98
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.55
+          "wind_speed": 4.17
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.54
+          "wind_speed": 4.47
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.76
+          "wind_speed": 4.41
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.98
+          "wind_speed": 3.88
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.19
+          "wind_speed": 4.02
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.24,
-          "wind_speed": 2.68
+          "wind_speed": 4.37
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.77
+          "wind_speed": 4.49
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.3,
-          "wind_speed": 4.65
+          "wind_speed": 3.79
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.3,
-          "wind_speed": 4.2
+          "wind_speed": 3.13
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.49
+          "wind_speed": 1.1
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.33
+          "wind_speed": 0.14
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.3,
-          "wind_speed": 3.0
+          "wind_speed": 2.5
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.32,
-          "wind_speed": 4.44
+          "wind_speed": 4.52
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.34,
-          "wind_speed": 5.03
+          "wind_speed": 4.98
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.36,
-          "wind_speed": 5.77
+          "wind_speed": 5.54
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.38,
-          "wind_speed": 6.28
+          "wind_speed": 5.5
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.4,
-          "wind_speed": 6.54
+          "wind_speed": 5.89
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.4,
-          "wind_speed": 6.02
+          "wind_speed": 5.8
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.42,
-          "wind_speed": 5.26
+          "wind_speed": 6.06
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.22
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 6.91
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 6.9
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 6.52
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 6.63
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 7.1
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 7.8
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.7
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.3
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 6.7
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.74,
+          "wind_speed": 6.02
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 5.85
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 7.8
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.02,
+          "wind_speed": 6.34
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 6.46
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 6.84
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 7.32
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.56,
+          "wind_speed": 7.91
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.7,
+          "wind_speed": 7.06
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 8.41
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.88,
+          "wind_speed": 8.5
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 8.81
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 9.04
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 10.51
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "gwangalli": {
       "observations": [
@@ -351,7 +351,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -366,7 +366,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -381,7 +381,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -396,7 +396,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 9.9
@@ -411,7 +411,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -427,253 +427,253 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 2006,
-      "forecast_fetch_duration_ms": 534,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 697,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.44,
-          "wind_speed": 3.22
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.4,
-          "wind_speed": 2.91
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 1.96
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.3,
-          "wind_speed": 2.73
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.83
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 2.3
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.38
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 1.87
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 2.52
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 2.4
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 2.73
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.09
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.32
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 3.14
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 2.88
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 2.41
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.18,
-          "wind_speed": 2.6
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 2.64
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 2.6
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 2.69
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.14,
-          "wind_speed": 3.04
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.14,
-          "wind_speed": 3.61
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.16,
-          "wind_speed": 4.03
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.2,
-          "wind_speed": 3.7
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.5
+          "wind_speed": 4.24
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.35
+          "wind_speed": 3.5
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.36
+          "wind_speed": 3.22
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.4
+          "wind_speed": 3.28
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.36
+          "wind_speed": 3.13
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.04
+          "wind_speed": 3.22
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.22,
-          "wind_speed": 2.92
+          "wind_speed": 3.5
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.11
+          "wind_speed": 3.56
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.24
+          "wind_speed": 3.26
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.22,
-          "wind_speed": 2.64
+          "wind_speed": 3.19
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.24,
-          "wind_speed": 2.28
+          "wind_speed": 3.49
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.28,
-          "wind_speed": 2.95
+          "wind_speed": 3.54
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.3,
-          "wind_speed": 3.45
+          "wind_speed": 3.05
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.3,
-          "wind_speed": 3.34
+          "wind_speed": 2.84
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.28,
-          "wind_speed": 2.98
+          "wind_speed": 1.56
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.14
+          "wind_speed": 1.68
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.3,
-          "wind_speed": 2.75
+          "wind_speed": 3.18
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.32,
-          "wind_speed": 3.33
+          "wind_speed": 3.61
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.34,
-          "wind_speed": 3.67
+          "wind_speed": 3.62
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.36,
-          "wind_speed": 4.08
+          "wind_speed": 3.62
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.38,
-          "wind_speed": 4.29
+          "wind_speed": 3.67
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.4,
-          "wind_speed": 4.43
+          "wind_speed": 3.94
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.4,
-          "wind_speed": 4.09
+          "wind_speed": 3.83
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.42,
-          "wind_speed": 3.55
+          "wind_speed": 4.05
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 4.11
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 4.18
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 4.06
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 3.91
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 4.0
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 4.24
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 4.62
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.52
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.32
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 4.06
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.74,
+          "wind_speed": 3.92
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 4.03
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 4.46
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.02,
+          "wind_speed": 4.1
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 4.28
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 4.63
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 4.65
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.56,
+          "wind_speed": 5.22
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.7,
+          "wind_speed": 4.52
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 5.14
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.88,
+          "wind_speed": 5.3
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 5.04
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 4.34
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 5.01
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "songjeong": {
       "observations": [
@@ -687,7 +687,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -702,7 +702,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -717,7 +717,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -732,7 +732,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 17.6
@@ -747,7 +747,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -763,267 +763,267 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 1009,
-      "forecast_fetch_duration_ms": 573,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 697,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.54,
-          "wind_speed": 2.72
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.48,
-          "wind_speed": 2.41
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.44,
-          "wind_speed": 1.61
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.38,
-          "wind_speed": 2.3
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 2.43
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.32,
-          "wind_speed": 2.09
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.32
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 1.94
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 2.62
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 2.55
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 2.91
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.04
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.16
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.01
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.61
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.44
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.73
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.52
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.39
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.48
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 2.94
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.08
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.33
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.92
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.3,
-          "wind_speed": 2.78
+          "wind_speed": 3.47
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.28,
-          "wind_speed": 2.69
+          "wind_speed": 2.66
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.28,
-          "wind_speed": 2.58
+          "wind_speed": 2.37
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.75
+          "wind_speed": 2.55
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.88
+          "wind_speed": 2.47
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.61
+          "wind_speed": 2.86
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.64
+          "wind_speed": 3.3
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.28,
-          "wind_speed": 2.92
+          "wind_speed": 3.26
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.02
+          "wind_speed": 2.91
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.3,
-          "wind_speed": 2.48
+          "wind_speed": 2.97
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.32,
-          "wind_speed": 2.15
+          "wind_speed": 3.18
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.32,
-          "wind_speed": 2.64
+          "wind_speed": 3.23
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.34,
-          "wind_speed": 3.38
+          "wind_speed": 2.94
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.34,
-          "wind_speed": 3.14
+          "wind_speed": 2.66
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.36,
-          "wind_speed": 2.73
+          "wind_speed": 1.14
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.36,
-          "wind_speed": 2.56
+          "wind_speed": 0.71
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.38,
-          "wind_speed": 2.19
+          "wind_speed": 1.97
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.42,
-          "wind_speed": 2.79
+          "wind_speed": 2.87
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.44,
-          "wind_speed": 3.05
+          "wind_speed": 3.18
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.46,
-          "wind_speed": 3.77
+          "wind_speed": 3.64
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.5,
-          "wind_speed": 4.29
+          "wind_speed": 3.76
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.52,
-          "wind_speed": 4.43
+          "wind_speed": 4.07
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.54,
-          "wind_speed": 4.14
+          "wind_speed": 3.92
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.56,
-          "wind_speed": 3.61
+          "wind_speed": 4.21
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 4.24
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.63
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 4.62
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 4.26
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 4.46
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 4.72
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 5.1
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 5.01
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.92,
+          "wind_speed": 4.72
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.94,
+          "wind_speed": 4.43
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.04,
+          "wind_speed": 4.15
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.14,
+          "wind_speed": 4.24
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.24,
+          "wind_speed": 5.4
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.42,
+          "wind_speed": 4.54
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.6,
+          "wind_speed": 4.57
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 4.75
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 2.12,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.3,
+          "wind_speed": 4.67
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.38,
+          "wind_speed": 5.5
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.48,
+          "wind_speed": 5.51
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.56,
+          "wind_speed": 5.51
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.54,
+          "wind_speed": 5.69
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.52,
+          "wind_speed": 6.62
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "songdo": {
       "observations": [
         {
           "spot_id": "songdo",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.4,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1031,14 +1031,14 @@
         {
           "spot_id": "songdo",
           "metric": "wind_speed",
-          "value": null,
+          "value": 5.16,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1046,14 +1046,14 @@
         {
           "spot_id": "songdo",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1061,14 +1061,14 @@
         {
           "spot_id": "songdo",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 2.8
@@ -1076,14 +1076,14 @@
         {
           "spot_id": "songdo",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1093,32 +1093,273 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10011,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 948,
+      "forecast_fetch_duration_ms": 636,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 5.25
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.11
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.23
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.46
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.13
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.26
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.07
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.05
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.1
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 5.16
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.24
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 4.92
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 4.75
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 3.71
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 3.5
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 4.34
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 4.79
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 4.78
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.29
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.19
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.25
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 5.07
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 4.66
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 4.62
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.78
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.63
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 4.92
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 4.75
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 4.73
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 4.59
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 4.87
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 5.09
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 0.98,
+          "wind_speed": 5.02
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.08,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.2,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.32,
+          "wind_speed": 5.33
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.46,
+          "wind_speed": 6.48
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.58,
+          "wind_speed": 6.0
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.66,
+          "wind_speed": 5.98
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.72,
+          "wind_speed": 5.77
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.8,
+          "wind_speed": 5.71
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.82,
+          "wind_speed": 4.54
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.84,
+          "wind_speed": 4.46
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "dadaepo": {
       "observations": [
         {
           "spot_id": "dadaepo",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.4,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1126,14 +1367,14 @@
         {
           "spot_id": "dadaepo",
           "metric": "wind_speed",
-          "value": null,
+          "value": 9.83,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1141,14 +1382,14 @@
         {
           "spot_id": "dadaepo",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1156,14 +1397,14 @@
         {
           "spot_id": "dadaepo",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 8.2
@@ -1171,14 +1412,14 @@
         {
           "spot_id": "dadaepo",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1188,18 +1429,259 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10012,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 691,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 8.9
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 8.86
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 9.62
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 10.09
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 9.51
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 9.65
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 10.07
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 9.73
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 9.41
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 9.68
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 10.02
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 10.14
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 9.73
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 9.14
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 7.47
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.55
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 7.91
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 8.61
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 8.75
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 9.6
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 9.39
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 9.7
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 10.06
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 10.47
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 10.67
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 10.51
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 9.69
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 9.21
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 9.49
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 9.46
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 9.86
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 9.76
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 9.64
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 9.45
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 9.7
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 9.56
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 10.0
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 0.78,
+          "wind_speed": 9.29
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 9.68
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 0.94,
+          "wind_speed": 9.99
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.04,
+          "wind_speed": 10.03
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.14,
+          "wind_speed": 11.83
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.24,
+          "wind_speed": 11.62
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 11.72
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.38,
+          "wind_speed": 11.63
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 11.75
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.46,
+          "wind_speed": 9.93
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.5,
+          "wind_speed": 10.71
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "ilgwang": {
       "observations": [
@@ -1213,7 +1695,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1228,7 +1710,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1243,7 +1725,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1258,7 +1740,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 25.9
@@ -1273,7 +1755,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1289,253 +1771,253 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 995,
-      "forecast_fetch_duration_ms": 545,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 731,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.5,
-          "wind_speed": 3.36
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.46,
-          "wind_speed": 2.72
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.42,
-          "wind_speed": 2.15
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.38,
-          "wind_speed": 3.24
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 3.37
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.32,
-          "wind_speed": 3.16
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.38
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.13
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.99
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.86
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.97
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.57
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.2
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.47
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 4.05
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.74
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.69
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.91
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.5
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.54
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.11
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.0
+          "wind_speed": 3.94
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.0
+          "wind_speed": 2.61
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.05
+          "wind_speed": 2.31
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.28
+          "wind_speed": 2.92
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.72
+          "wind_speed": 3.28
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.24,
-          "wind_speed": 4.0
+          "wind_speed": 4.22
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.26,
-          "wind_speed": 4.52
+          "wind_speed": 5.44
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.28,
-          "wind_speed": 5.02
+          "wind_speed": 5.19
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.3,
-          "wind_speed": 5.28
+          "wind_speed": 4.72
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.32,
-          "wind_speed": 4.03
+          "wind_speed": 4.43
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.34,
-          "wind_speed": 3.64
+          "wind_speed": 4.9
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.36,
-          "wind_speed": 4.49
+          "wind_speed": 5.17
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.38,
-          "wind_speed": 5.58
+          "wind_speed": 5.12
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.4,
-          "wind_speed": 5.38
+          "wind_speed": 4.95
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.4,
-          "wind_speed": 5.0
+          "wind_speed": 3.24
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.42,
-          "wind_speed": 4.59
+          "wind_speed": 3.81
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.44,
-          "wind_speed": 4.3
+          "wind_speed": 4.8
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.46,
-          "wind_speed": 4.92
+          "wind_speed": 4.95
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.48,
-          "wind_speed": 5.25
+          "wind_speed": 5.77
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.52,
-          "wind_speed": 6.26
+          "wind_speed": 6.2
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.54,
-          "wind_speed": 7.34
+          "wind_speed": 6.62
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.58,
-          "wind_speed": 7.34
+          "wind_speed": 6.91
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.6,
-          "wind_speed": 7.28
+          "wind_speed": 6.77
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.64,
-          "wind_speed": 6.82
+          "wind_speed": 7.52
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 7.86
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 8.58
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 8.29
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 7.81
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.84,
+          "wind_speed": 8.1
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 8.58
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.9,
+          "wind_speed": 8.97
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.96,
+          "wind_speed": 8.8
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 1.0,
+          "wind_speed": 8.14
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 1.06,
+          "wind_speed": 7.63
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.2,
+          "wind_speed": 7.05
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.36,
+          "wind_speed": 7.35
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.5,
+          "wind_speed": 9.71
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.72,
+          "wind_speed": 8.4
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.92,
+          "wind_speed": 8.08
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 2.14,
+          "wind_speed": 7.91
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 2.3,
+          "wind_speed": 8.78
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 2.44,
+          "wind_speed": 8.49
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.6,
+          "wind_speed": 8.96
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.66,
+          "wind_speed": 9.11
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.74,
+          "wind_speed": 8.86
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.8,
+          "wind_speed": 8.83
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.78,
+          "wind_speed": 10.12
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.74,
+          "wind_speed": 11.62
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "imnang": {
       "observations": [
@@ -1549,7 +2031,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1564,7 +2046,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1579,7 +2061,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1594,7 +2076,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "울산 조위관측소",
           "reference_station_code": "DT_0020",
           "reference_distance_km": 22.9
@@ -1609,7 +2091,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1625,267 +2107,267 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 1009,
-      "forecast_fetch_duration_ms": 570,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 734,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.48,
-          "wind_speed": 1.94
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.44,
-          "wind_speed": 1.27
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.4,
-          "wind_speed": 2.28
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.36,
-          "wind_speed": 2.3
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 2.83
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.3,
-          "wind_speed": 2.7
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.05
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.73
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.44
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.3
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.8
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.44
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.18
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.35
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 2.92
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.24
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.41
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 2.95
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.0
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.26
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.47
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.3,
-          "wind_speed": 3.09
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.83
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 2.4
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.37
+          "wind_speed": 3.02
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.59
+          "wind_speed": 2.11
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.26,
-          "wind_speed": 2.92
+          "wind_speed": 2.12
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.22
+          "wind_speed": 2.87
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.67
+          "wind_speed": 3.36
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.3,
-          "wind_speed": 4.21
+          "wind_speed": 4.19
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.32,
-          "wind_speed": 4.8
+          "wind_speed": 5.25
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.34,
-          "wind_speed": 5.15
+          "wind_speed": 5.08
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.36,
-          "wind_speed": 5.28
+          "wind_speed": 4.7
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.38,
-          "wind_speed": 4.38
+          "wind_speed": 4.43
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.4,
-          "wind_speed": 3.83
+          "wind_speed": 4.68
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.42,
-          "wind_speed": 4.27
+          "wind_speed": 4.68
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.44,
-          "wind_speed": 4.88
+          "wind_speed": 4.75
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.46,
-          "wind_speed": 4.78
+          "wind_speed": 4.68
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.46,
-          "wind_speed": 4.52
+          "wind_speed": 3.2
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.48,
-          "wind_speed": 4.33
+          "wind_speed": 3.75
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.5,
-          "wind_speed": 3.86
+          "wind_speed": 3.83
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.54,
-          "wind_speed": 3.93
+          "wind_speed": 4.03
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.56,
-          "wind_speed": 4.33
+          "wind_speed": 4.68
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.58,
-          "wind_speed": 5.37
+          "wind_speed": 5.16
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.62,
-          "wind_speed": 6.26
+          "wind_speed": 5.73
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.64,
-          "wind_speed": 6.31
+          "wind_speed": 5.87
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.66,
-          "wind_speed": 6.29
+          "wind_speed": 6.01
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.7,
-          "wind_speed": 6.04
+          "wind_speed": 6.55
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 6.82
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 7.14
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.78,
+          "wind_speed": 6.77
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 6.5
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 6.79
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.9,
+          "wind_speed": 6.94
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.94,
+          "wind_speed": 7.24
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 1.02,
+          "wind_speed": 7.08
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 1.08,
+          "wind_speed": 6.55
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 6.24
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.34,
+          "wind_speed": 6.02
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.5,
+          "wind_speed": 6.36
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.68,
+          "wind_speed": 7.92
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.9,
+          "wind_speed": 7.33
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 2.12,
+          "wind_speed": 6.84
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 2.34,
+          "wind_speed": 6.74
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 2.46,
+          "wind_speed": 7.09
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 2.56,
+          "wind_speed": 7.31
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.68,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.72,
+          "wind_speed": 7.05
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.76,
+          "wind_speed": 6.9
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.8,
+          "wind_speed": 6.49
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.78,
+          "wind_speed": 7.16
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.76,
+          "wind_speed": 8.66
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "busanhang": {
       "observations": [
         {
           "spot_id": "busanhang",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.22,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1893,14 +2375,14 @@
         {
           "spot_id": "busanhang",
           "metric": "wind_speed",
-          "value": null,
+          "value": 5.37,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1908,14 +2390,14 @@
         {
           "spot_id": "busanhang",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1923,14 +2405,14 @@
         {
           "spot_id": "busanhang",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 0.0
@@ -1938,14 +2420,14 @@
         {
           "spot_id": "busanhang",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1955,32 +2437,273 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10013,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 728,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.14,
+          "wind_speed": 6.18
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.18,
+          "wind_speed": 5.86
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.59
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.26,
+          "wind_speed": 5.56
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.32
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.41
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.33
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.38
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.32
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 5.46
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 5.01
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 4.57
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 3.45
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.26,
+          "wind_speed": 3.4
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 4.74
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 5.24
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 5.41
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 5.59
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.41
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.72
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.61
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.65
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.66
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 5.51
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 5.19
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.35
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.36
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 5.61
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.51
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.49
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 5.22
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.5,
+          "wind_speed": 5.42
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 5.71
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 5.57
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 5.28
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 5.35
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 5.89
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 0.96,
+          "wind_speed": 5.72
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.06,
+          "wind_speed": 7.2
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 6.58
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.22,
+          "wind_speed": 6.65
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 6.69
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.36,
+          "wind_speed": 6.41
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.38,
+          "wind_speed": 4.9
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.38,
+          "wind_speed": 4.96
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "gamcheon": {
       "observations": [
         {
           "spot_id": "gamcheon",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.4,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -1988,14 +2711,14 @@
         {
           "spot_id": "gamcheon",
           "metric": "wind_speed",
-          "value": null,
+          "value": 5.16,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2003,14 +2726,14 @@
         {
           "spot_id": "gamcheon",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2018,14 +2741,14 @@
         {
           "spot_id": "gamcheon",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 2.9
@@ -2033,14 +2756,14 @@
         {
           "spot_id": "gamcheon",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2050,18 +2773,259 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10014,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 948,
+      "forecast_fetch_duration_ms": 636,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 5.25
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.11
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.23
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.46
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.13
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.26
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.07
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.05
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 5.1
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 5.16
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.24
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 4.92
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 4.75
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 3.71
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 3.5
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 4.34
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 4.79
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 4.78
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.29
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.19
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 5.25
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 5.07
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 4.66
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 4.62
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.78
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 4.63
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 4.92
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 4.75
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 4.73
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 4.59
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 4.87
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 5.09
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 0.98,
+          "wind_speed": 5.02
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.08,
+          "wind_speed": 5.03
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.2,
+          "wind_speed": 5.15
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.32,
+          "wind_speed": 5.33
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.46,
+          "wind_speed": 6.48
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.58,
+          "wind_speed": 6.0
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.66,
+          "wind_speed": 5.98
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.72,
+          "wind_speed": 5.77
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.8,
+          "wind_speed": 5.71
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.82,
+          "wind_speed": 4.54
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.84,
+          "wind_speed": 4.46
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "daebyeon": {
       "observations": [
@@ -2075,7 +3039,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2090,7 +3054,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2105,7 +3069,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2120,7 +3084,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 23.8
@@ -2135,7 +3099,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2151,267 +3115,267 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 1994,
-      "forecast_fetch_duration_ms": 553,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 758,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.5,
-          "wind_speed": 3.36
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.46,
-          "wind_speed": 2.72
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.42,
-          "wind_speed": 2.15
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.38,
-          "wind_speed": 3.24
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 3.37
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.32,
-          "wind_speed": 3.16
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.38
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.13
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.99
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.86
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.97
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.57
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.2
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.47
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 4.05
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.74
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.69
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.91
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.5
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.54
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.11
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.0
+          "wind_speed": 3.94
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.0
+          "wind_speed": 2.61
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.05
+          "wind_speed": 2.31
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.22,
-          "wind_speed": 3.28
+          "wind_speed": 2.92
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.24,
-          "wind_speed": 3.72
+          "wind_speed": 3.28
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.24,
-          "wind_speed": 4.0
+          "wind_speed": 4.22
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.26,
-          "wind_speed": 4.52
+          "wind_speed": 5.44
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.28,
-          "wind_speed": 5.02
+          "wind_speed": 5.19
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.3,
-          "wind_speed": 5.28
+          "wind_speed": 4.72
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.32,
-          "wind_speed": 4.03
+          "wind_speed": 4.43
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.34,
-          "wind_speed": 3.64
+          "wind_speed": 4.9
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.36,
-          "wind_speed": 4.49
+          "wind_speed": 5.17
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.38,
-          "wind_speed": 5.58
+          "wind_speed": 5.12
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.4,
-          "wind_speed": 5.38
+          "wind_speed": 4.95
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.4,
-          "wind_speed": 5.0
+          "wind_speed": 3.24
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.42,
-          "wind_speed": 4.59
+          "wind_speed": 3.81
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.44,
-          "wind_speed": 4.3
+          "wind_speed": 4.8
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.46,
-          "wind_speed": 4.92
+          "wind_speed": 4.95
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.48,
-          "wind_speed": 5.25
+          "wind_speed": 5.77
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.52,
-          "wind_speed": 6.26
+          "wind_speed": 6.2
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.54,
-          "wind_speed": 7.34
+          "wind_speed": 6.62
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.58,
-          "wind_speed": 7.34
+          "wind_speed": 6.91
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.6,
-          "wind_speed": 7.28
+          "wind_speed": 6.77
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.64,
-          "wind_speed": 6.82
+          "wind_speed": 7.52
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 7.86
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 8.58
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 8.29
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 7.81
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.84,
+          "wind_speed": 8.1
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 8.58
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.9,
+          "wind_speed": 8.97
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.96,
+          "wind_speed": 8.8
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 1.0,
+          "wind_speed": 8.14
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 1.06,
+          "wind_speed": 7.63
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.2,
+          "wind_speed": 7.05
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.36,
+          "wind_speed": 7.35
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.5,
+          "wind_speed": 9.71
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.72,
+          "wind_speed": 8.4
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.92,
+          "wind_speed": 8.08
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 2.14,
+          "wind_speed": 7.91
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 2.3,
+          "wind_speed": 8.78
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 2.44,
+          "wind_speed": 8.49
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.6,
+          "wind_speed": 8.96
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.66,
+          "wind_speed": 9.11
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.74,
+          "wind_speed": 8.86
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.8,
+          "wind_speed": 8.83
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.78,
+          "wind_speed": 10.12
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.74,
+          "wind_speed": 11.62
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "dadaepohang": {
       "observations": [
         {
           "spot_id": "dadaepohang",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.4,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2419,14 +3383,14 @@
         {
           "spot_id": "dadaepohang",
           "metric": "wind_speed",
-          "value": null,
+          "value": 7.46,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2434,14 +3398,14 @@
         {
           "spot_id": "dadaepohang",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2449,14 +3413,14 @@
         {
           "spot_id": "dadaepohang",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 8.1
@@ -2464,14 +3428,14 @@
         {
           "spot_id": "dadaepohang",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2481,32 +3445,273 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10015,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 735,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 8.15
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 8.01
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 8.33
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 8.47
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 7.75
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.53
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.75
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.75
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.76
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 7.72
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 7.88
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 6.83
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.18
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 4.79
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 6.57
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 7.19
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 7.56
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.94
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.59
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 7.88
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 7.76
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.79
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.86
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.65
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 6.91
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 6.55
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 6.84
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 6.79
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 7.28
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 7.09
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 7.07
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 6.92
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.32
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 7.66
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 0.78,
+          "wind_speed": 7.34
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 7.59
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 0.94,
+          "wind_speed": 7.75
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.04,
+          "wind_speed": 8.36
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.14,
+          "wind_speed": 10.06
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.24,
+          "wind_speed": 9.49
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 9.05
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.38,
+          "wind_speed": 8.81
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 8.46
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.46,
+          "wind_speed": 6.6
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.5,
+          "wind_speed": 8.0
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "taejongdae": {
       "observations": [
         {
           "spot_id": "taejongdae",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.38,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2514,14 +3719,14 @@
         {
           "spot_id": "taejongdae",
           "metric": "wind_speed",
-          "value": null,
+          "value": 6.72,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2529,14 +3734,14 @@
         {
           "spot_id": "taejongdae",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2544,14 +3749,14 @@
         {
           "spot_id": "taejongdae",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 6.8
@@ -2559,14 +3764,14 @@
         {
           "spot_id": "taejongdae",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2576,32 +3781,273 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10017,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 1412,
+      "forecast_fetch_duration_ms": 630,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 8.32
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 7.93
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.79
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 7.52
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.89
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 6.71
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 6.89
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 6.67
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 6.66
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 6.5
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.84
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 7.17
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 6.54
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.44,
+          "wind_speed": 5.74
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 4.4
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 3.91
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 6.24
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.5,
+          "wind_speed": 6.98
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.54,
+          "wind_speed": 7.47
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 7.62
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 7.24
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 7.63
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 7.38
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.6,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 7.35
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.68,
+          "wind_speed": 7.3
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.72,
+          "wind_speed": 6.87
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.78,
+          "wind_speed": 6.61
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 6.92
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.84,
+          "wind_speed": 7.07
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 7.54
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 7.44
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.9,
+          "wind_speed": 7.42
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.92,
+          "wind_speed": 7.0
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.0,
+          "wind_speed": 7.16
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.06,
+          "wind_speed": 7.29
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.14,
+          "wind_speed": 7.4
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.32,
+          "wind_speed": 6.87
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.48,
+          "wind_speed": 6.9
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.66,
+          "wind_speed": 7.71
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.82,
+          "wind_speed": 7.74
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.98,
+          "wind_speed": 9.84
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.14,
+          "wind_speed": 9.24
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.24,
+          "wind_speed": 9.12
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.36,
+          "wind_speed": 9.23
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.46,
+          "wind_speed": 8.65
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.46,
+          "wind_speed": 7.36
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.46,
+          "wind_speed": 9.69
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "oryukdo": {
       "observations": [
         {
           "spot_id": "oryukdo",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.22,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2609,14 +4055,14 @@
         {
           "spot_id": "oryukdo",
           "metric": "wind_speed",
-          "value": null,
+          "value": 5.25,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2624,14 +4070,14 @@
         {
           "spot_id": "oryukdo",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2639,14 +4085,14 @@
         {
           "spot_id": "oryukdo",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 8.0
@@ -2654,14 +4100,14 @@
         {
           "spot_id": "oryukdo",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2671,18 +4117,259 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10018,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 1421,
+      "forecast_fetch_duration_ms": 633,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 6.74
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.96
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.42
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.26,
+          "wind_speed": 5.47
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.19
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.32
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.22
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 4.88
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 4.83
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.24
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 5.46
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.74
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.16
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 2.78
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 2.46
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.89
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.83
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 6.11
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.77
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.22
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.07
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.39
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.43
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 6.56
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 6.34
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 6.3
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 6.53
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.0
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 6.45
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.74,
+          "wind_speed": 6.21
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 6.71
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.02,
+          "wind_speed": 6.06
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 6.4
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 7.06
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.56,
+          "wind_speed": 8.6
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.7,
+          "wind_speed": 7.57
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 8.23
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.88,
+          "wind_speed": 8.61
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 8.13
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 7.82
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 10.45
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "cheongsapo": {
       "observations": [
@@ -2696,7 +4383,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2711,7 +4398,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2726,7 +4413,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2741,7 +4428,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 15.8
@@ -2756,7 +4443,7 @@
           "is_missing": false,
           "is_stale": false,
           "missing_reason": null,
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -2772,267 +4459,267 @@
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 1046,
-      "forecast_fetch_duration_ms": 556,
+      "observation_fetch_duration_ms": 865,
+      "forecast_fetch_duration_ms": 731,
       "forecast": [
-        {
-          "time": "2026-12-18T00:00:00",
-          "wave_height": 0.54,
-          "wind_speed": 4.14
-        },
-        {
-          "time": "2026-12-18T01:00:00",
-          "wave_height": 0.48,
-          "wind_speed": 3.89
-        },
-        {
-          "time": "2026-12-18T02:00:00",
-          "wave_height": 0.44,
-          "wind_speed": 2.82
-        },
-        {
-          "time": "2026-12-18T03:00:00",
-          "wave_height": 0.38,
-          "wind_speed": 3.69
-        },
-        {
-          "time": "2026-12-18T04:00:00",
-          "wave_height": 0.34,
-          "wind_speed": 3.93
-        },
-        {
-          "time": "2026-12-18T05:00:00",
-          "wave_height": 0.32,
-          "wind_speed": 3.21
-        },
-        {
-          "time": "2026-12-18T06:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 3.45
-        },
-        {
-          "time": "2026-12-18T07:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 2.75
-        },
-        {
-          "time": "2026-12-18T08:00:00",
-          "wave_height": 0.26,
-          "wind_speed": 3.61
-        },
-        {
-          "time": "2026-12-18T09:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 3.8
-        },
-        {
-          "time": "2026-12-18T10:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 4.0
-        },
-        {
-          "time": "2026-12-18T11:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T12:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.39
-        },
-        {
-          "time": "2026-12-18T13:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.09
-        },
-        {
-          "time": "2026-12-18T14:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.55
-        },
-        {
-          "time": "2026-12-18T15:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.06
-        },
-        {
-          "time": "2026-12-18T16:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.67
-        },
-        {
-          "time": "2026-12-18T17:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.03
-        },
-        {
-          "time": "2026-12-18T18:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.02
-        },
-        {
-          "time": "2026-12-18T19:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 3.97
-        },
-        {
-          "time": "2026-12-18T20:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.31
-        },
-        {
-          "time": "2026-12-18T21:00:00",
-          "wave_height": 0.22,
-          "wind_speed": 4.6
-        },
-        {
-          "time": "2026-12-18T22:00:00",
-          "wave_height": 0.24,
-          "wind_speed": 4.96
-        },
-        {
-          "time": "2026-12-18T23:00:00",
-          "wave_height": 0.28,
-          "wind_speed": 4.47
-        },
         {
           "time": "2026-12-19T00:00:00",
           "wave_height": 0.3,
-          "wind_speed": 4.39
+          "wind_speed": 5.19
         },
         {
           "time": "2026-12-19T01:00:00",
           "wave_height": 0.28,
-          "wind_speed": 4.35
+          "wind_speed": 4.21
         },
         {
           "time": "2026-12-19T02:00:00",
           "wave_height": 0.28,
-          "wind_speed": 4.02
+          "wind_speed": 4.05
         },
         {
           "time": "2026-12-19T03:00:00",
           "wave_height": 0.26,
-          "wind_speed": 4.07
+          "wind_speed": 4.16
         },
         {
           "time": "2026-12-19T04:00:00",
           "wave_height": 0.26,
-          "wind_speed": 4.16
+          "wind_speed": 3.98
         },
         {
           "time": "2026-12-19T05:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.55
+          "wind_speed": 4.17
         },
         {
           "time": "2026-12-19T06:00:00",
           "wave_height": 0.26,
-          "wind_speed": 3.54
+          "wind_speed": 4.47
         },
         {
           "time": "2026-12-19T07:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.76
+          "wind_speed": 4.41
         },
         {
           "time": "2026-12-19T08:00:00",
           "wave_height": 0.28,
-          "wind_speed": 3.98
+          "wind_speed": 3.88
         },
         {
           "time": "2026-12-19T09:00:00",
           "wave_height": 0.3,
-          "wind_speed": 3.19
+          "wind_speed": 4.02
         },
         {
           "time": "2026-12-19T10:00:00",
           "wave_height": 0.32,
-          "wind_speed": 2.68
+          "wind_speed": 4.37
         },
         {
           "time": "2026-12-19T11:00:00",
           "wave_height": 0.32,
-          "wind_speed": 3.77
+          "wind_speed": 4.49
         },
         {
           "time": "2026-12-19T12:00:00",
           "wave_height": 0.34,
-          "wind_speed": 4.65
+          "wind_speed": 3.79
         },
         {
           "time": "2026-12-19T13:00:00",
           "wave_height": 0.34,
-          "wind_speed": 4.2
+          "wind_speed": 3.13
         },
         {
           "time": "2026-12-19T14:00:00",
           "wave_height": 0.36,
-          "wind_speed": 3.49
+          "wind_speed": 1.1
         },
         {
           "time": "2026-12-19T15:00:00",
           "wave_height": 0.36,
-          "wind_speed": 3.33
+          "wind_speed": 0.14
         },
         {
           "time": "2026-12-19T16:00:00",
           "wave_height": 0.38,
-          "wind_speed": 3.0
+          "wind_speed": 2.5
         },
         {
           "time": "2026-12-19T17:00:00",
           "wave_height": 0.42,
-          "wind_speed": 4.44
+          "wind_speed": 4.52
         },
         {
           "time": "2026-12-19T18:00:00",
           "wave_height": 0.44,
-          "wind_speed": 5.03
+          "wind_speed": 4.98
         },
         {
           "time": "2026-12-19T19:00:00",
           "wave_height": 0.46,
-          "wind_speed": 5.77
+          "wind_speed": 5.54
         },
         {
           "time": "2026-12-19T20:00:00",
           "wave_height": 0.5,
-          "wind_speed": 6.28
+          "wind_speed": 5.5
         },
         {
           "time": "2026-12-19T21:00:00",
           "wave_height": 0.52,
-          "wind_speed": 6.54
+          "wind_speed": 5.89
         },
         {
           "time": "2026-12-19T22:00:00",
           "wave_height": 0.54,
-          "wind_speed": 6.02
+          "wind_speed": 5.8
         },
         {
           "time": "2026-12-19T23:00:00",
           "wave_height": 0.56,
-          "wind_speed": 5.26
+          "wind_speed": 6.06
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 6.22
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 6.91
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.7,
+          "wind_speed": 6.9
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.76,
+          "wind_speed": 6.52
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 6.63
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.82,
+          "wind_speed": 7.1
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.86,
+          "wind_speed": 7.8
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 7.7
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.92,
+          "wind_speed": 7.3
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.94,
+          "wind_speed": 6.7
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 1.04,
+          "wind_speed": 6.02
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 1.14,
+          "wind_speed": 5.85
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 1.24,
+          "wind_speed": 7.8
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.42,
+          "wind_speed": 6.34
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.6,
+          "wind_speed": 6.46
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 6.84
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 7.32
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 2.12,
+          "wind_speed": 7.91
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 2.3,
+          "wind_speed": 7.06
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 2.38,
+          "wind_speed": 8.41
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 2.48,
+          "wind_speed": 8.5
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 2.56,
+          "wind_speed": 8.81
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 2.54,
+          "wind_speed": 9.04
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 2.52,
+          "wind_speed": 10.51
         }
       ],
       "forecast_status": "available",
       "forecast_missing_reason": null,
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     },
     "igidae": {
       "observations": [
         {
           "spot_id": "igidae",
           "metric": "wave_height",
-          "value": null,
+          "value": 0.22,
           "unit": "m",
-          "observed_at": null,
-          "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 해양모델(MFWAM/ECMWF)",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -3040,14 +4727,14 @@
         {
           "spot_id": "igidae",
           "metric": "wind_speed",
-          "value": null,
+          "value": 5.25,
           "unit": "m/s",
-          "observed_at": null,
-          "source": "KHOA 해양관측부이(실측)",
-          "is_missing": true,
+          "observed_at": "2026-12-19T06:30:00",
+          "source": "Open-Meteo 기상모델",
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -3055,14 +4742,14 @@
         {
           "spot_id": "igidae",
           "metric": "current_speed",
-          "value": null,
+          "value": 0.034,
           "unit": "m/s",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -3070,14 +4757,14 @@
         {
           "spot_id": "igidae",
           "metric": "tide_level",
-          "value": null,
+          "value": 82.0,
           "unit": "cm",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 조위관측소(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": "부산 조위관측소",
           "reference_station_code": "DT_0005",
           "reference_distance_km": 8.4
@@ -3085,14 +4772,14 @@
         {
           "spot_id": "igidae",
           "metric": "water_temp",
-          "value": null,
+          "value": 14.86,
           "unit": "°C",
-          "observed_at": null,
+          "observed_at": "2026-12-17T15:00:00",
           "source": "KHOA 바다누리(실측)",
-          "is_missing": true,
+          "is_missing": false,
           "is_stale": false,
-          "missing_reason": "source_timeout",
-          "fetched_at": "2026-12-18T12:18:31.904069",
+          "missing_reason": null,
+          "fetched_at": "2026-12-18T21:44:59.283387",
           "reference_station_name": null,
           "reference_station_code": null,
           "reference_distance_km": null
@@ -3102,18 +4789,259 @@
         "kind": "none",
         "threshold_value": null,
         "effective_at": null,
-        "source": "특보 소스 없음",
-        "is_missing": true,
+        "source": "기상청 특보",
+        "is_missing": false,
         "is_stale": false
       },
       "llm_prose": null,
       "prose_status": "generation_unavailable",
-      "observation_fetch_duration_ms": 10009,
-      "forecast_fetch_duration_ms": 10019,
-      "forecast": [],
-      "forecast_status": "source_timeout",
-      "forecast_missing_reason": "source_timeout",
-      "forecast_collected_at": "2026-12-18T12:18:31.904069"
+      "observation_fetch_duration_ms": 948,
+      "forecast_fetch_duration_ms": 649,
+      "forecast": [
+        {
+          "time": "2026-12-19T00:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 6.74
+        },
+        {
+          "time": "2026-12-19T01:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.96
+        },
+        {
+          "time": "2026-12-19T02:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.42
+        },
+        {
+          "time": "2026-12-19T03:00:00",
+          "wave_height": 0.26,
+          "wind_speed": 5.47
+        },
+        {
+          "time": "2026-12-19T04:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.2
+        },
+        {
+          "time": "2026-12-19T05:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.19
+        },
+        {
+          "time": "2026-12-19T06:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.32
+        },
+        {
+          "time": "2026-12-19T07:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 5.22
+        },
+        {
+          "time": "2026-12-19T08:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 4.88
+        },
+        {
+          "time": "2026-12-19T09:00:00",
+          "wave_height": 0.22,
+          "wind_speed": 4.83
+        },
+        {
+          "time": "2026-12-19T10:00:00",
+          "wave_height": 0.24,
+          "wind_speed": 5.24
+        },
+        {
+          "time": "2026-12-19T11:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 5.46
+        },
+        {
+          "time": "2026-12-19T12:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.74
+        },
+        {
+          "time": "2026-12-19T13:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.16
+        },
+        {
+          "time": "2026-12-19T14:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 2.78
+        },
+        {
+          "time": "2026-12-19T15:00:00",
+          "wave_height": 0.28,
+          "wind_speed": 2.46
+        },
+        {
+          "time": "2026-12-19T16:00:00",
+          "wave_height": 0.3,
+          "wind_speed": 4.89
+        },
+        {
+          "time": "2026-12-19T17:00:00",
+          "wave_height": 0.32,
+          "wind_speed": 5.83
+        },
+        {
+          "time": "2026-12-19T18:00:00",
+          "wave_height": 0.34,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-19T19:00:00",
+          "wave_height": 0.36,
+          "wind_speed": 6.11
+        },
+        {
+          "time": "2026-12-19T20:00:00",
+          "wave_height": 0.38,
+          "wind_speed": 5.77
+        },
+        {
+          "time": "2026-12-19T21:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.22
+        },
+        {
+          "time": "2026-12-19T22:00:00",
+          "wave_height": 0.4,
+          "wind_speed": 6.07
+        },
+        {
+          "time": "2026-12-19T23:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.39
+        },
+        {
+          "time": "2026-12-20T00:00:00",
+          "wave_height": 0.42,
+          "wind_speed": 6.43
+        },
+        {
+          "time": "2026-12-20T01:00:00",
+          "wave_height": 0.46,
+          "wind_speed": 6.56
+        },
+        {
+          "time": "2026-12-20T02:00:00",
+          "wave_height": 0.48,
+          "wind_speed": 6.34
+        },
+        {
+          "time": "2026-12-20T03:00:00",
+          "wave_height": 0.52,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-20T04:00:00",
+          "wave_height": 0.56,
+          "wind_speed": 6.3
+        },
+        {
+          "time": "2026-12-20T05:00:00",
+          "wave_height": 0.58,
+          "wind_speed": 6.53
+        },
+        {
+          "time": "2026-12-20T06:00:00",
+          "wave_height": 0.62,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T07:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T08:00:00",
+          "wave_height": 0.64,
+          "wind_speed": 7.0
+        },
+        {
+          "time": "2026-12-20T09:00:00",
+          "wave_height": 0.66,
+          "wind_speed": 6.45
+        },
+        {
+          "time": "2026-12-20T10:00:00",
+          "wave_height": 0.74,
+          "wind_speed": 6.21
+        },
+        {
+          "time": "2026-12-20T11:00:00",
+          "wave_height": 0.8,
+          "wind_speed": 6.08
+        },
+        {
+          "time": "2026-12-20T12:00:00",
+          "wave_height": 0.88,
+          "wind_speed": 6.71
+        },
+        {
+          "time": "2026-12-20T13:00:00",
+          "wave_height": 1.02,
+          "wind_speed": 6.06
+        },
+        {
+          "time": "2026-12-20T14:00:00",
+          "wave_height": 1.16,
+          "wind_speed": 6.4
+        },
+        {
+          "time": "2026-12-20T15:00:00",
+          "wave_height": 1.3,
+          "wind_speed": 7.06
+        },
+        {
+          "time": "2026-12-20T16:00:00",
+          "wave_height": 1.44,
+          "wind_speed": 7.21
+        },
+        {
+          "time": "2026-12-20T17:00:00",
+          "wave_height": 1.56,
+          "wind_speed": 8.6
+        },
+        {
+          "time": "2026-12-20T18:00:00",
+          "wave_height": 1.7,
+          "wind_speed": 7.57
+        },
+        {
+          "time": "2026-12-20T19:00:00",
+          "wave_height": 1.78,
+          "wind_speed": 8.23
+        },
+        {
+          "time": "2026-12-20T20:00:00",
+          "wave_height": 1.88,
+          "wind_speed": 8.61
+        },
+        {
+          "time": "2026-12-20T21:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 8.13
+        },
+        {
+          "time": "2026-12-20T22:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 7.82
+        },
+        {
+          "time": "2026-12-20T23:00:00",
+          "wave_height": 1.96,
+          "wind_speed": 10.45
+        }
+      ],
+      "forecast_status": "available",
+      "forecast_missing_reason": null,
+      "forecast_collected_at": "2026-12-18T21:44:59.283387"
     }
   }
 }
